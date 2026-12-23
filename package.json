@@ -1,0 +1,11 @@
+{
+  "name": "tekser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Тексер: таксистерге арналған көлік тексеру прототипі / прототип проверки машины для таксистов",
+  "author": "Уатбаев Максат (Maksat Uatbayev), Telegram @MAKSIMTUBE",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server/server.mjs", "test": "node --test test/" }
+}

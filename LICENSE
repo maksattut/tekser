@@ -1,0 +1,81 @@
+TEKSER ATTRIBUTION LICENSE, VERSION 1.0
+Тексер авторлық лицензиясы / Авторская лицензия «Тексер»
+
+Copyright (c) 2026 Уатбаев Максат (Maksat Uatbayev), Telegram: @MAKSIMTUBE
+
+------------------------------------------------------------------------
+ENGLISH (governing text)
+------------------------------------------------------------------------
+
+"Work" means the source code, texts, breakdown cards, interface, images and
+documentation in this repository. "Product" means any application, website or
+service that contains or is based on the Work or a substantial part of it.
+
+1. Grant. Permission is granted, free of charge, to any person or company to
+   use, copy, modify, merge, publish, distribute, integrate, sublicense and
+   sell copies of the Work, including for commercial purposes, subject to the
+   conditions below.
+
+2. Visible attribution. Every Product available to users must show the line
+
+       Идея мен прототип авторы: Уатбаев Максат (@MAKSIMTUBE)
+
+   or its equivalent in the language of the Product ("Автор идеи и прототипа:
+   Уатбаев Максат (@MAKSIMTUBE)", "Idea and prototype by Maksat Uatbayev
+   (@MAKSIMTUBE)"). The line must be legible and placed on the screen of the
+   feature itself or in the "About" section of the Product.
+
+3. Notices. This license and the copyright notice above must be kept in all
+   copies of the source code. Modified versions must state that they were
+   changed.
+
+4. No false authorship or endorsement. You may not present yourself as the
+   author of the original Work, or state that the author endorses your
+   Product, without written permission.
+
+5. Sublicensing. Anyone who receives the Work from you must be bound by
+   conditions 2, 3 and 4.
+
+6. Termination. If you breach these conditions, your rights end. They are
+   restored if you fix the breach within 30 days after you learn of it.
+
+7. Safety. The Work is a prototype. The cards, prices and AI answers have not
+   been verified by a qualified mechanic, are not a diagnosis and must be
+   checked by a specialist before being offered to drivers.
+
+8. No warranty. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS
+   NOT LIABLE FOR ANY CLAIM, DAMAGE OR OTHER LIABILITY ARISING FROM THE WORK
+   OR ITS USE.
+
+------------------------------------------------------------------------
+ҚАЗАҚША (түсіндірме аударма)
+------------------------------------------------------------------------
+
+Жобаны тегін пайдалануға, өзгертуге, өз қосымшаңызға енгізуге және
+коммерциялық мақсатта қолдануға болады. Шарттары:
+- функцияның экранында немесе «Қосымша туралы» бөлімінде мына жол көрініп
+  тұруы керек: «Идея мен прототип авторы: Уатбаев Максат (@MAKSIMTUBE)»;
+- бастапқы кодта осы лицензия мен авторлық белгі сақталуы керек;
+- өзгертілген нұсқада өзгерістер енгізілгені көрсетілуі керек;
+- өзін бастапқы жобаның авторы деп көрсетуге болмайды;
+- жобаны сізден алған адам да осы шарттарды сақтауы керек.
+Шарт бұзылса, рұқсат тоқтайды; 30 күн ішінде түзетілсе, қалпына келеді.
+Бұл прототип: карточкалар, бағалар мен ЖИ жауаптары диагноз емес,
+жүргізушілерге ұсынбас бұрын оларды маман тексеруі керек. Кепілдік жоқ.
+
+------------------------------------------------------------------------
+НА РУССКОМ (пояснительный перевод)
+------------------------------------------------------------------------
+
+Проект можно бесплатно использовать, менять, встраивать в своё приложение и
+применять в коммерческих целях. Условия:
+- на экране функции или в разделе «О приложении» должна быть видна строка
+  «Автор идеи и прототипа: Уатбаев Максат (@MAKSIMTUBE)»;
+- в исходном коде сохраняются эта лицензия и знак авторства;
+- в изменённой версии указано, что она изменена;
+- нельзя выдавать себя за автора исходного проекта;
+- тот, кто получил проект от вас, соблюдает эти же условия.
+При нарушении разрешение прекращается; если исправить нарушение за 30 дней,
+оно восстанавливается. Это прототип: карточки, цены и ответы ИИ не являются
+диагнозом, до показа водителям их должен проверить специалист. Гарантий нет.

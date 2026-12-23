@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тексер</title>
+<meta name="claude:search" content="Тексер: прототип проверки машины для таксистов. Водитель выбирает модель, отмечает звук и признаки, добавляет фото или видео и получает светофор, вероятные причины, цену работы и фразу для мастера. Қазақша және орысша. Car symptom checker, автодиагностика.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1330);--ink:light-dark(#10183a,#f1f4ff);--dim:light-dark(#4d567a,#b3bcdf);--line:light-dark(#d5daec,#2f3a68);--soft:light-dark(#eff2fd,#172150);--blue:#1b45cf;--sun:#ffd42a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:auto;padding-inline:16px}
+h2{font-size:21px;line-height:1.2;margin:32px 0 12px}p{margin:0 0 10px}
+button,textarea,label.file{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--blue);color:#fff;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:14px}
+.top b{font-size:19px;font-weight:800}
+.lang{display:flex;border:1px solid #ffffff80;border-radius:10px;overflow:hidden}
+.lang button{border:0;background:none;color:#fff;min-width:52px;height:44px}
+.lang button[aria-pressed=true]{background:#fff;color:#1b45cf;font-weight:600}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.05;font-weight:800;margin:22px 0 8px;text-wrap:balance}
+header p{max-width:46ch;color:#e3e9ff}
+header svg{display:block;width:100%;height:auto;margin-top:4px}
+</style>
+<header><div class="w">
+<div class="top"><b>Тексер</b><div class="lang" role="group" aria-label="Тіл / Язык"><button id="kk" aria-pressed="true">Қаз</button><button id="ru" aria-pressed="false">Рус</button></div></div>
+<h1 data-t="h1"></h1><p data-t="lead"></p>
+<svg viewBox="0 0 720 210" aria-hidden="true">
+<rect y="180" width="720" height="30" fill="#10183a"/><path d="M0 195h720" stroke="#fff" stroke-width="4" stroke-dasharray="46 34" opacity=".55"/>
+<ellipse cx="318" cy="182" rx="238" ry="8" fill="#0a1026" opacity=".6"/>
+<path d="M88 158c-9-26-4-48 20-54l78-13c36-31 72-49 122-49 58 0 92 17 128 50l82 14c25 5 37 24 33 52z" fill="#fff"/>
+<path d="M88 158c-3-9-5-17-4-25h466c2 8 2 16 1 25z" fill="#cbd5fb"/>
+<path d="M208 92c28-23 56-35 90-36v37zM312 56c44 0 73 11 103 38l-103-1z" fill="#1c2b73"/>
+<path d="M208 92c28-23 56-35 90-36l-34 37z" fill="#4666d8"/>
+<path d="M305 58v98M206 102l-6 54M424 104l6 52" stroke="#aebaf0" stroke-width="3" fill="none"/>
+<path d="M322 111h22M222 111h20" stroke="#7083cf" stroke-width="5" stroke-linecap="round"/>
+<path d="M518 111l28 7c4 8 5 13 5 19h-24z" fill="#ffd42a"/><path d="M89 116h20v20H85z" fill="#ff5a4a"/>
+<path d="M286 42l6-19h48l6 19z" fill="#ffd42a"/><path d="M299 33h34" stroke="#10183a" stroke-width="5" stroke-dasharray="7 5"/>
+<g fill="#10183a"><circle cx="168" cy="156" r="31"/><circle cx="470" cy="156" r="31"/></g><g fill="#cbd5fb"><circle cx="168" cy="156" r="16"/><circle cx="470" cy="156" r="16"/></g><g fill="#1b45cf"><circle cx="168" cy="156" r="5"/><circle cx="470" cy="156" r="5"/></g>
+<path d="M642 180v-26" stroke="#10183a" stroke-width="12"/><rect x="608" y="20" width="68" height="138" rx="16" fill="#10183a"/>
+<circle cx="642" cy="47" r="17" fill="#ff5a4a"/><circle cx="642" cy="89" r="17" fill="#ffd42a"/><circle cx="642" cy="131" r="17" fill="#2fc471"/>
+</svg></div></header>
+
+<style>
+.ex{background:var(--sun);color:#10183a;padding-block:14px}.ex p{margin:0 0 8px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.ex button{background:#10183a;color:#fff;border:0;border-radius:10px;min-height:44px;padding:8px 14px;text-align:start}
+.cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.cars{grid-template-columns:minmax(0,1fr)}}
+.pick{background:var(--bg);border:2px solid var(--line);border-radius:10px;min-height:46px;padding:8px 14px;text-align:start}
+.cars .pick b{display:block}.cars .pick span{color:var(--dim);font-size:14px}
+.pick[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}.pick[aria-pressed=true] span{color:#e3e9ff}
+.sub{color:var(--dim);margin:14px 0 6px;font-size:15px}
+#flags{display:grid;gap:8px}#flags .pick{border-color:#e0402f}#flags .pick[aria-pressed=true]{background:#c22a1b;border-color:#c22a1b}
+textarea{width:100%;min-height:92px;padding:12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);resize:vertical}
+label.file{display:inline-flex;align-items:center;min-height:48px;padding:8px 16px;border:2px dashed var(--blue);border-radius:10px;cursor:pointer;font-weight:600}
+label.file:focus-within{outline:3px solid var(--sun)}label.file input{position:absolute;opacity:0;width:1px;height:1px}
+#thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#thumbs button{border:0;padding:0;background:none;position:relative}
+#thumbs img{display:block;width:84px;height:84px;object-fit:cover;border-radius:8px}#thumbs i{position:absolute;right:4px;top:4px;background:#10183a;color:#fff;border-radius:6px;padding:0 7px;font-style:normal}
+.go{width:100%;min-height:58px;margin-top:26px;border:0;border-radius:12px;background:var(--sun);color:#10183a;font-weight:800;font-size:19px}
+.go:disabled{opacity:.65;cursor:wait}.msg{color:var(--dim);font-size:15px;margin-top:8px;min-height:24px}
+</style>
+<div class="ex"><div class="w"><p data-t="ex"></p><div class="row" id="ex"></div></div></div>
+<main class="w">
+<h2 data-t="car"></h2><div class="cars" id="cars"></div>
+<h2 data-t="danger"></h2><div id="flags"></div>
+<h2 data-t="signs"></h2><div id="tags"></div>
+<h2 data-t="own"></h2><textarea id="note" maxlength="600"></textarea>
+<h2 data-t="media"></h2><p class="sub" data-t="mediaNote" style="margin-top:0"></p>
+<label class="file"><input type="file" id="file" accept="image/*,video/*" multiple><span data-t="add"></span></label><div id="thumbs"></div>
+<button class="go" id="go" data-t="go"></button><p class="msg" id="msg" role="status"></p>
+</main>
+
+<style>
+#out{scroll-margin-top:0}.sig{padding-block:26px}.sig.green{background:#0f7a43;color:#fff}.sig.yellow{background:#ffd42a;color:#10183a}.sig.red{background:#b92518;color:#fff}
+.sig .w{display:flex;gap:18px;align-items:center}.lamps{flex:none;display:grid;gap:7px;padding:10px;border-radius:15px;background:#10183a}
+.lamps i{width:32px;height:32px;border-radius:50%;background:#384167}.red .lamps i:nth-child(1){background:#ff5a4a}.yellow .lamps i:nth-child(2){background:#ffd42a}.green .lamps i:nth-child(3){background:#2fc471}
+.sig h2{font-size:clamp(27px,7vw,40px);line-height:1.08;margin:0 0 8px}.sig p{margin:0 0 4px}
+.cause{border-top:2px solid var(--line);padding:16px 0}.cause h3{font-size:19px;line-height:1.25;margin:2px 0 8px}.like{color:var(--dim);font-size:15px}
+.cause dl{margin:0;display:grid;gap:8px}.cause dt{font-weight:600}.cause dd{margin:0}
+.say{background:var(--soft);border-radius:10px;padding:12px;margin-top:10px}.say button{background:none;border:0;padding:0;min-height:44px;color:light-dark(#1b45cf,#a9bcff);font-weight:600;text-decoration:underline}
+.cause a,footer a{color:inherit}.cause small,.warn{font-size:14px;color:var(--dim)}.warn{background:var(--soft);padding:12px;border-radius:10px}
+footer{background:#10183a;color:#fff;margin-top:44px;padding-block:26px}footer p{color:#dfe5ff}footer b{color:#fff}
+</style>
+<section id="out" hidden aria-live="polite"></section>
+<footer><div class="w"><p><b data-t="author"></b></p><p data-t="foot"></p><p><a href="https://t.me/MAKSIMTUBE">Telegram: @MAKSIMTUBE</a></p></div></footer>
+
+<script src="config.js"></script>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body></html>
