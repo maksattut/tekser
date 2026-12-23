@@ -1,4 +1,4 @@
-/* Тексер: интерфейс. Автор идеи и прототипа: Уатбаев Максат (@MAKSIMTUBE). */
+/* Тексер: интерфейс. Автор идеи и прототипа: Уатбаев Максат (@makst1mes). */
 {
 const T = globalThis.TEKSER, $ = id => document.getElementById(id);
 const L = {

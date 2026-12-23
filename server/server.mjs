@@ -1,6 +1,6 @@
 /* Тексер: сервер-мысал / пример сервера. Тәуелділіксіз / без зависимостей, Node 20+.
    Іске қосу / запуск:  ANTHROPIC_API_KEY=... node server/server.mjs
-   Автор: Уатбаев Максат (@MAKSIMTUBE) */
+   Автор: Уатбаев Максат (@makst1mes) */
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import "../cards.js";
